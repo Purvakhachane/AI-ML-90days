@@ -1,3 +1,5 @@
+#30 december 2026
+
 #loop statement
 
 for i in range(10):
@@ -36,3 +38,18 @@ i=1
 while i<=10:
     print(i)
     i=i+1
+
+print("------------------------------")
+#BREAK STATEMENTS
+for i in range (1,11):
+    if i==5:
+        break
+    print(i)
+
+print("------------------------------")
+
+#continue statements
+for i in range (1,11):
+    if i==5:
+        continue
+    print(i)
